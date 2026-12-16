@@ -27,6 +27,18 @@ The content model builds a user profile from items in the interaction history an
 
 The archived results compare precision, Spearman correlation and nDCG. Report the selected neighborhood or weighting with each setting.
 
+### Reading the recorded top-ten scores
+
+![P at 10 and nDCG at 10 for weighted content and both Pearson recommenders](recommendation-top-ten.png)
+
+| Saved setting | P@10 | nDCG@10 |
+| --- | ---: | ---: |
+| Weighted content profile | 0.0144 | 0.0138 |
+| User-based Pearson, 100 neighbors | 0.0018 | 0.0015 |
+| Item-based Pearson, 100 neighbors | 0.0030 | 0.0034 |
+
+Each row uses the notebook's held-out interaction dictionary. P@10 measures the density of relevant items among the first ten positions. nDCG@10 rewards placing relevant items earlier. The weighted content run leads these three saved configurations on both metrics. The scores describe this evaluation setup and are small in absolute terms.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
