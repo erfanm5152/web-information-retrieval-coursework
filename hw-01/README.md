@@ -21,6 +21,10 @@ flowchart LR
 
 The submitted BM25, unigram, bigram and combined comparison plots are included. Precision at k, MAP and MRR describe different aspects of retrieval.
 
+### Replayed retrieval example
+
+With an empty stopword list and identity stemming for the toy input, the submitted BM25 class returned A (“graph search graph”, score 0.5305) and B (“graph algorithms”, score 0.4333) for the query “graph”. The unrelated passage C (“marine data”) fell outside the result set.
+
 ## Reproduce the work
 
 Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
