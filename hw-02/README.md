@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Static retrieval scores the query against candidate vectors directly. The learned model consumes separate query and answer representations and is trained with positive pairs and sampled negatives. In the staged experiment, the first ranker limits the search space and the second ranker reorders the shortlist. A relevant item absent from the shortlist cannot be recovered by reranking.
+
 ## Results and examples
 
 Compare MRR, MAP and precision at 5 and 10 for the static, learned and two-stage variants.

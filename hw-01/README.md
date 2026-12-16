@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+BM25 combines term frequency, inverse document frequency and passage length normalization. The language models score how likely each passage makes the query, using unigram or bigram context. The validation plots are for parameter selection. The final comparison uses the test judgments. MRR emphasizes the first relevant passage, while MAP reflects relevant passages across the ranked list.
+
 ## Results and examples
 
 The submitted BM25, unigram, bigram and combined comparison plots are included. Precision at k, MAP and MRR describe different aspects of retrieval.
