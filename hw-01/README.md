@@ -1,0 +1,32 @@
+# Classical passage ranking
+
+## Problem
+
+Rank answer passages for a query and compare exact term matching with probabilistic language models.
+
+## Approach
+
+Build a BM25 index and unigram and bigram language models. Use judged validation queries to choose parameters, then compute ranked lists for the test queries.
+
+```mermaid
+flowchart LR
+    A["Read passages and judgments"]
+    B["Normalize and index text"]
+    C["Tune on validation"]
+    D["Evaluate rankings on test"]
+    A --> B --> C --> D
+```
+
+## Results and examples
+
+The submitted BM25, unigram, bigram and combined comparison plots are included. Precision at k, MAP and MRR describe different aspects of retrieval.
+
+## Reproduce the work
+
+Open the submitted notebook in Jupyter or Colab. Install its imported dependencies, obtain the data described below, then execute the cells in order. Update the original course or Colab paths to your local copies.
+
+Python, NumPy, pandas. Use the train, validation and test JSON files from IR-03-1-HW1-Data.zip.
+
+## Submitted artifacts
+
+- [notebook.ipynb](notebook.ipynb)
