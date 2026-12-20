@@ -48,3 +48,7 @@ NumPy, pandas, transformers. HW3_dataset.zip supplies metadata, interaction hist
 ## Submitted artifacts
 
 - [notebook.ipynb](notebook.ipynb)
+
+### Synthetic recommendation ranking
+
+Suppose two invented readers have rated the same items A and B. For reader A, a ranked list of ten unseen items has one relevant item at rank two. Precision at 10 is 1/10 = 0.1. With binary relevance and only one relevant item, nDCG at 10 is 1/log₂(3) ≈ 0.631. Reordering the hit to rank one keeps precision fixed and raises nDCG to 1. This example uses no recorded user identifiers or ratings.
